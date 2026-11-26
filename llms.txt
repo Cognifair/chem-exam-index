@@ -1,0 +1,19 @@
+# 高考化学真题卡索引（Cognifair）
+
+主索引:  https://cdn.jsdelivr.net/gh/Cognifair/chem-exam-index@v1/points.json
+元信息:  https://cdn.jsdelivr.net/gh/Cognifair/chem-exam-index@v1/index.json
+逐题:    https://cdn.jsdelivr.net/gh/Cognifair/chem-exam-index@v1/chapters/<file>
+备用:    https://raw.githubusercontent.com/Cognifair/chem-exam-index/v1/points.json
+
+任务：把墨墨记忆卡化学真题引用挂到用户自己的卡片里。
+
+步骤：
+1. 读 points.json，用用户要讲的考点匹配 point。
+2. 取该考点的 root_ids，最多挑 3 个。
+3. 需要核对题干时，按 chapter_file 读分片，用 root_id 找到对应题目。
+4. 在用户卡片正文末尾追加：[Card#ID/<root_id>#<年份><省份>·<考点>]
+
+硬规则：
+- 只用 root_id（mkjr_ 开头），不要用 card_id（mkjc_ 开头）。
+- ID 大小写敏感；一条引用最多串 5 个 root_id。
+- 只能写用户自己的牌组；索引不含解析和图片，不要编造解析内容。

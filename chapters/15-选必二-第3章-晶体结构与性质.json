@@ -1,0 +1,1830 @@
+[
+ {
+  "root_id": "mkjr_WoN26y8J_1.M.h_cmKxXiQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "云南",
+  "year": "2026",
+  "type": "单选",
+  "answer": "A",
+  "stem": "我国科学家合成了一种大环化合物甲，能与形成超分子乙，其变化过程如图。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "乙的晶体类型为共价晶体"
+   },
+   {
+    "label": "B",
+    "text": "该过程体现了大环对的捕获与释放"
+   },
+   {
+    "label": "C",
+    "text": "乙中的与大环之间存在分子间作用力"
+   },
+   {
+    "label": "D",
+    "text": "调控pH可使甲和丙中的杂化方式发生可逆转变"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_WoN26y8J_1.M.h_cmKxXiQ#2026云南·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_dtgX.HdBZEm1ginp2edlow",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "云南",
+  "year": "2026",
+  "type": "单选",
+  "answer": "A",
+  "stem": "镍配合物是贵金属催化剂的重要替代品。某实验小组设计了一种制备Ni(Ⅱ)配合物的方法，原理如下： [图] 已知：CH2Cl2有毒、易挥发，。 实验步骤如下： Ⅰ．向双颈烧瓶中加入10 mL含(1 mmol)的乙醇溶液，通过仪器a逐滴加入3 mL含bpy(2 mmol)的乙醇溶液(装置如图，加热及夹持装置省略)，加热搅拌，冷却至室温。 [图] Ⅱ．将上述溶液减压蒸除乙醇，加入20 mL CH2Cl2溶解，再加少量蒸馏水洗涤、分液。 Ⅲ．有机层经减压蒸除溶剂，加入15 mL乙醇和2 mmol NaBPh4(Ph为苯基)，产生沉淀。经过滤、洗涤、干燥得粗产品，进一步提纯后得紫色晶体(配合物Z，)。 回答下列问题： （1）仪器a的名称为______。 （2）下列安全标识中，本实验不涉及的是______(填标号)。",
+  "options": [
+   {
+    "label": "A",
+    "text": "核磁共振氢谱法"
+   },
+   {
+    "label": "B",
+    "text": "质谱法"
+   },
+   {
+    "label": "C",
+    "text": "红外光谱法"
+   },
+   {
+    "label": "D",
+    "text": "X射线衍射法 （8）实验小组进一步探究不同投料比对Ni(Ⅱ)配合物结构的影响，以进行投料，按上述制备方法得红色晶体。推测的配位数为______。"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_dtgX.HdBZEm1ginp2edlow#2026云南·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_wUUtwjkY0jQut4Y.JTnHog",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "四川",
+  "year": "2026",
+  "type": "单选",
+  "answer": "D",
+  "stem": "某课题组合成的一种配合物，其内部空腔可识别并包裹特定结构的分子，形成超分子胶囊。该配合物的阴离子部分，其结构如图所示。 [图] 下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "的配位数为6"
+   },
+   {
+    "label": "B",
+    "text": "配合物内部空腔通过非共价键作用识别特定结构的分子"
+   },
+   {
+    "label": "C",
+    "text": "改变配体骨架的基团或链的长短，配合物内部空腔可适配不同结构的分子"
+   },
+   {
+    "label": "D",
+    "text": "替换后，配体骨架的电子云分布不会发生改变"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_wUUtwjkY0jQut4Y.JTnHog#2026四川·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_O5sDPCFH4TbwurTvy.l2TQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "四川",
+  "year": "2026",
+  "type": "单选",
+  "answer": "D",
+  "stem": "氧化物钙钛矿型晶胞中的离子半径关系为(M为顶点阳离子，N为体心阳离子)，当时，会形成立方晶胞。一种由、和形成的钙钛矿型晶胞如图所示，其，。 [图] 下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "紧邻12个"
+   },
+   {
+    "label": "B",
+    "text": "晶胞中1位上的分数坐标为"
+   },
+   {
+    "label": "C",
+    "text": "晶胞中"
+   },
+   {
+    "label": "D",
+    "text": "取代()形成的是立方晶胞"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_O5sDPCFH4TbwurTvy.l2TQ#2026四川·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_0OnNAuLm55Lm2wWoqc4nzg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "北京",
+  "year": "2023",
+  "type": "单选",
+  "answer": "A",
+  "stem": "中国科学家首次成功制得大面积单晶石墨炔，是碳材料科学的一大进步。 [图] 下列关于金刚石、石墨、石墨炔的说法正确的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "三种物质中均有碳碳原子间的键"
+   },
+   {
+    "label": "B",
+    "text": "三种物质中的碳原子都是杂化"
+   },
+   {
+    "label": "C",
+    "text": "三种物质的晶体类型相同"
+   },
+   {
+    "label": "D",
+    "text": "三种物质均能导电"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_0OnNAuLm55Lm2wWoqc4nzg#2023北京·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_OYphN5JLSqaAOGGmUKvktQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "天津",
+  "year": "2023",
+  "type": "单选",
+  "answer": "A",
+  "stem": "近年来我国航天事业发展迅速，下列对所涉及化学知识的叙述错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "“嫦娥五号”取回的月壤样品中含有天然玻璃物质，玻璃是晶体"
+   },
+   {
+    "label": "B",
+    "text": "“天舟六号”壳体使用了铝合金，合金是金属材料"
+   },
+   {
+    "label": "C",
+    "text": "“长征七号”采用了液氧煤油发动机，煤油是混合物"
+   },
+   {
+    "label": "D",
+    "text": "“天宫”空间站新补充了一批氙推进剂，氙是稀有气体"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_OYphN5JLSqaAOGGmUKvktQ#2023天津·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_.5J8EbPgl6NJFATkyktzDQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "山东",
+  "year": "2023",
+  "type": "单选",
+  "answer": "B",
+  "stem": "石墨与F2在450℃反应，石墨层间插入F得到层状结构化合物(CF)x，该物质仍具润滑性，其单层局部结构如图所示。下列关于该化合物的说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "与石墨相比，(CF)x导电性增强"
+   },
+   {
+    "label": "B",
+    "text": "与石墨相比，(CF)x抗氧化性增强"
+   },
+   {
+    "label": "C",
+    "text": "(CF)x中的键长比短"
+   },
+   {
+    "label": "D",
+    "text": "1mol(CF)x中含有2xmol共价单键"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_.5J8EbPgl6NJFATkyktzDQ#2023山东·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_WajITH2mMYnvAE5sqiDZhA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "河北",
+  "year": "2023",
+  "type": "单选",
+  "answer": "B",
+  "stem": "锆是重要的战略金属，可从其氧化物中提取。下图是某种锆的氧化物晶体的立方晶胞，为阿伏加德罗常数的值。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "该氧化物的化学式为"
+   },
+   {
+    "label": "B",
+    "text": "该氧化物的密度为"
+   },
+   {
+    "label": "C",
+    "text": "原子之间的最短距离为"
+   },
+   {
+    "label": "D",
+    "text": "若坐标取向不变，将p点原子平移至原点，则q点原子位于晶胞面的面心"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_WajITH2mMYnvAE5sqiDZhA#2023河北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_ULiskDaJcI_VONDae3Nhmg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "云南",
+  "year": "2025",
+  "type": "单选",
+  "answer": "C",
+  "stem": "是优良的固态电解质材料，取代部分后产生空位，可提升传导性能。取代后材料的晶胞结构示意图(未画出)及其作为电解质的电池装置如下。下列说法错误的是 [图] [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "每个晶胞中个数为12"
+   },
+   {
+    "label": "B",
+    "text": "该晶胞在yz平面的投影为第二张图"
+   },
+   {
+    "label": "C",
+    "text": "取代后，该电解质的化学式为"
+   },
+   {
+    "label": "D",
+    "text": "若只有发生迁移，外电路转移的电子数与通过截面MNPQ的数目相等"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_ULiskDaJcI_VONDae3Nhmg#2025云南·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_c6a4LV1keVO1GAnktmaRjw",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "山西",
+  "year": "2025",
+  "type": "单选",
+  "answer": "A",
+  "stem": "一种负热膨胀材料的立方晶胞结构如图，晶胞密度为，阿伏加德罗常数的值为，下列说法错误的是 [图] [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "沿晶胞体对角线方向的投影图为第二张图"
+   },
+   {
+    "label": "B",
+    "text": "和B均为杂化"
+   },
+   {
+    "label": "C",
+    "text": "晶体中与最近且距离相等的有6个"
+   },
+   {
+    "label": "D",
+    "text": "和B的最短距离为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_c6a4LV1keVO1GAnktmaRjw#2025山西·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_DVA4HWdeAQHOpDR.fEr11A",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "广西",
+  "year": "2025",
+  "type": "单选",
+  "answer": "C",
+  "stem": "型晶态半导体材料由与碳族元素形成，其立方晶胞结构如图。已知：晶胞参数。下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "与Z紧邻的有4个"
+   },
+   {
+    "label": "B",
+    "text": "晶胞内之间最近的距离为"
+   },
+   {
+    "label": "C",
+    "text": "晶胞密度："
+   },
+   {
+    "label": "D",
+    "text": "若晶胞顶点替换，则"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_DVA4HWdeAQHOpDR.fEr11A#2025广西·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_aFgr3Vi4c00YiVY4uMmX2A",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖北",
+  "year": "2023",
+  "type": "单选",
+  "answer": "C",
+  "stem": "镧La和H可以形成一系列晶体材料，在储氢和超导等领域具有重要应用。，属于立方晶系，晶胞结构和参数如图所示。高压下，中的每个H结合4个H形成类似的结构，即得到晶体。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "晶体中La的配位数为8"
+   },
+   {
+    "label": "B",
+    "text": "晶体中H和H的最短距离："
+   },
+   {
+    "label": "C",
+    "text": "在晶胞中，H形成一个顶点数为40的闭合多面体笼"
+   },
+   {
+    "label": "D",
+    "text": "单位体积中含氢质量的计算式为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_aFgr3Vi4c00YiVY4uMmX2A#2023湖北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_ZQ1fztXZDwixQD0dnTgQNg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖南",
+  "year": "2025",
+  "type": "单选",
+  "answer": "A",
+  "stem": "掺杂的铋酸钡具有超导性。替代部分形成(摩尔质量为)，其晶胞结构如图所示。该立方晶胞的参数为，设为阿伏加德罗常数的值。下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "晶体中与铋离子最近且距离相等的有6个"
+   },
+   {
+    "label": "B",
+    "text": "晶胞中含有铋离子个数为8"
+   },
+   {
+    "label": "C",
+    "text": "第一电离能："
+   },
+   {
+    "label": "D",
+    "text": "晶体的密度为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_ZQ1fztXZDwixQD0dnTgQNg#2025湖南·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_cQEN.awS2zeuo0XRYu3FsA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖南",
+  "year": "2023",
+  "type": "单选",
+  "answer": "C",
+  "stem": "科学家合成了一种高温超导材料，其晶胞结构如图所示，该立方晶胞参数为。阿伏加德罗常数的值为。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "晶体最简化学式为"
+   },
+   {
+    "label": "B",
+    "text": "晶体中与最近且距离相等的有8个"
+   },
+   {
+    "label": "C",
+    "text": "晶胞中B和C原子构成的多面体有12个面"
+   },
+   {
+    "label": "D",
+    "text": "晶体的密度为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_cQEN.awS2zeuo0XRYu3FsA#2023湖南·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_M4H5rqA0dTQcc41BM2h1vg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "浙江",
+  "year": "2026",
+  "type": "单选",
+  "answer": "B",
+  "stem": "是片状晶体，结构如图，一元弱酸，下列说法不正确的是 [图] [图] [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "晶体中有氢键和范德华力第二张图"
+   },
+   {
+    "label": "B",
+    "text": "在水中电离"
+   },
+   {
+    "label": "C",
+    "text": "能与乙醇反应"
+   },
+   {
+    "label": "D",
+    "text": "可表示为第三张图"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_M4H5rqA0dTQcc41BM2h1vg#2026浙江·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_I9u_xZOmaF0MOW1I6CatFQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "山东",
+  "year": "2026",
+  "type": "单选",
+  "answer": "D",
+  "stem": "1-环己基乙胺（X）溶于酸形成铵盐阳离子（Y），Y与18-冠-6作用形成超分子阳离子（Z），下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "X→Y，键角增大"
+   },
+   {
+    "label": "B",
+    "text": "18-冠-6中C、O原子采取的轨道杂化方式相同"
+   },
+   {
+    "label": "C",
+    "text": "Z含手性碳原子"
+   },
+   {
+    "label": "D",
+    "text": "Z中存在共价键、离子键和氢键"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_I9u_xZOmaF0MOW1I6CatFQ#2026山东·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_H0Un0f.KUHmdbMPSg8QMfA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "江西",
+  "year": "2026",
+  "type": "单选",
+  "answer": "A",
+  "stem": "多相系超导体晶体结构如图，晶胞参数，，下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "1号Cu的坐标为"
+   },
+   {
+    "label": "B",
+    "text": "，，"
+   },
+   {
+    "label": "C",
+    "text": "Y和Ba的O配位数不相等"
+   },
+   {
+    "label": "D",
+    "text": "O原子占据金属原子的八面体空隙"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_H0Un0f.KUHmdbMPSg8QMfA#2026江西·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_qrEgX4jpohQlJdwvZGVJRQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "辽宁",
+  "year": "2023",
+  "type": "单选",
+  "answer": "C",
+  "stem": "晶体结构的缺陷美与对称美同样受关注。某富锂超离子导体的晶胞是立方体(图1)，进行镁离子取代及卤素共掺杂后，可获得高性能固体电解质材料(图2)。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "图1晶体密度为g∙cm-3"
+   },
+   {
+    "label": "B",
+    "text": "图1中O原子的配位数为6"
+   },
+   {
+    "label": "C",
+    "text": "图2表示的化学式为"
+   },
+   {
+    "label": "D",
+    "text": "取代产生的空位有利于传导"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_qrEgX4jpohQlJdwvZGVJRQ#2023辽宁·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_tRSpv4LfVyrR55eXbGNqgg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "江西",
+  "year": "2026",
+  "type": "单选",
+  "answer": "B",
+  "stem": "配合物X在光化学领域具有广泛的应用，为了探究N原子邻位取代基对其稳定性的影响，设计实验如下： [图] Ⅰ．在氩气保护下，将溶于4 mL除氧的二氯甲烷中，得到溶液； Ⅱ．在氩气保护下，将44 mg配体（为异丙基，为苄基）和4 mL除氧的二氯甲烷加入圆底烧瓶，混合溶解后再加入步骤Ⅰ所得溶液； Ⅲ．室温下搅拌，反应停止后，加入己烷，析出粗产品，纯化后得到暗橙色粉末。 回答下列问题： （1）配合物X中Cu（Ⅰ）的配位数为________。 （2）圆底烧瓶最合适的容量是________（填标号）。 [图] [图] [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "10 mL"
+   },
+   {
+    "label": "B",
+    "text": "25 mL"
+   },
+   {
+    "label": "C",
+    "text": "50 mL"
+   },
+   {
+    "label": "D",
+    "text": "100 mL （3）步骤Ⅰ中，除氧的目的是________________________。 （4）步骤Ⅲ中，不选择室温减压蒸馏，而选择加入己烷析晶，其优点是________________________________________。 （5）和的部分核磁共振氢谱图如下。中a碳上的H有2组峰，说明其化学环境存在差异，原因是________________________________________________________________________________________________________________________________________________________________________________________。 （6）选用不同取代基的配体，制备四种配合物，分别溶于二氯甲烷，所得溶液中加入乙腈（），测得配合物和乙腈二者平衡浓度的关系如图。综合所学分析图表，得出结论并说明理由____________________________________________________________________________________________。"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_tRSpv4LfVyrR55eXbGNqgg#2026江西·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_QBTb_vUr8WVg7B4KjijDAA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算",
+   "晶体的类型与性质"
+  ],
+  "province": "重庆",
+  "year": "2023",
+  "type": "单选",
+  "answer": "D",
+  "stem": "配合物[MA2L2]的分子结构以及分子在晶胞中的位置如图所示，下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "中心原子的配位数是4"
+   },
+   {
+    "label": "B",
+    "text": "晶胞中配合物分子的数目为2"
+   },
+   {
+    "label": "C",
+    "text": "晶体中相邻分子间存在范德华力"
+   },
+   {
+    "label": "D",
+    "text": "该晶体属于混合型晶体"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_QBTb_vUr8WVg7B4KjijDAA#2023重庆·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_1vqo3t2rocPPHWSE1sd5fg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体熔沸点比较",
+   "晶胞计算"
+  ],
+  "province": "上海",
+  "year": "2024",
+  "type": "多选",
+  "answer": "ACD",
+  "stem": "I.铝三种化合物的沸点如下表所示： [图] （1）解释三种卤化物沸点差异的原因_______。 （2）已知反应。 ① ② ③ ④ ⑤ 则_______。 （3）由图可知，若该反应自发，则该反应的_______。 [图] A B. C. D. II.已如的晶胞如图所示(已知结构为平行六面体，各棱长不相等，在棱心) [图] （4）该晶体中，每个，距离其最近的有_______个。",
+  "options": [
+   {
+    "label": "A",
+    "text": "5"
+   },
+   {
+    "label": "B",
+    "text": "12 （5）已知，一个晶胞的体积。求的晶胞密度_______。 （6）水解可得胶体，请解释用可净水的原因_______。 （7）用上述制得的胶体做电泳实验时，有某种胶体粒子向阴极移动，该粒子可能是_______。"
+   },
+   {
+    "label": "C",
+    "text": "B."
+   },
+   {
+    "label": "D",
+    "text": "D."
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_1vqo3t2rocPPHWSE1sd5fg#2024上海·晶体熔沸点比较]"
+ },
+ {
+  "root_id": "mkjr_Q5MISdwnaKVjBoax_sUu1Q",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖北",
+  "year": "2026",
+  "type": "单选",
+  "answer": "B",
+  "stem": "固体材料具有相变制冷效应，室温下其立方体晶胞结构示意图如下。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "每个晶胞中有4个"
+   },
+   {
+    "label": "B",
+    "text": "每个周围有12个紧邻的"
+   },
+   {
+    "label": "C",
+    "text": "之间的最短距离是"
+   },
+   {
+    "label": "D",
+    "text": "晶体密度表示为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_Q5MISdwnaKVjBoax_sUu1Q#2026湖北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_BJZKcbh9Qo4avBiIsSMGpA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "湖北",
+  "year": "2026",
+  "type": "单选",
+  "answer": "B",
+  "stem": "腰带状的[20]胶原烯，兼具刚性与空腔适应性，能有效结合或形成超分子。 [图] [图] 下列有关[20]胶原烯说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "苯环与甲基的数量比为"
+   },
+   {
+    "label": "B",
+    "text": "通过氢键作用与、形成超分子"
+   },
+   {
+    "label": "C",
+    "text": "超分子能在一定条件下释放、"
+   },
+   {
+    "label": "D",
+    "text": "能结合一定尺寸范围内的、衍生物"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_BJZKcbh9Qo4avBiIsSMGpA#2026湖北·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr__Rgs7kaTpGfAGfHjeaLm9w",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "浙江",
+  "year": "2024",
+  "type": "多选",
+  "answer": "AB",
+  "stem": "氧是构建化合物的重要元素。请回答： （1）某化合物的晶胞如图1，的配位数(紧邻的阳离子数)为_______；写出该化合物的化学式_______，写出该化合物与足量溶液反应的化学方程式_______。 [图] （2）下列有关单核微粒的描述正确的是_______。 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "的基态原子电子排布方式只有一种"
+   },
+   {
+    "label": "B",
+    "text": "的第二电离能的第一电离能"
+   },
+   {
+    "label": "C",
+    "text": "的基态原子简化电子排布式为"
+   },
+   {
+    "label": "D",
+    "text": "原子变成，优先失去轨道上的电子 （3）化合物和的结构如图2。 ①和中羟基与水均可形成氢键()，按照氢键由强到弱对三种酸排序_______，请说明理由_______。 ②已知、钠盐的碱性，请从结构角度说明理由_______。"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr__Rgs7kaTpGfAGfHjeaLm9w#2024浙江·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_uiq24OpgnOADfUod2jY2zQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "天津",
+  "year": "2024",
+  "type": "单选",
+  "answer": "B",
+  "stem": "我国学者在碳化硅()表面制备出超高迁移率半导体外延石墨烯。下列说法正确的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "是离子化合物"
+   },
+   {
+    "label": "B",
+    "text": "晶体的熔点高、硬度大"
+   },
+   {
+    "label": "C",
+    "text": "核素的质子数为8"
+   },
+   {
+    "label": "D",
+    "text": "石墨烯属于烯烃"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_uiq24OpgnOADfUod2jY2zQ#2024天津·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_E8CM5177rvPIqOTbtHxNBg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "安徽",
+  "year": "2024",
+  "type": "单选",
+  "answer": "B",
+  "stem": "研究人员制备了一种具有锂离子通道的导电氧化物()，其立方晶胞和导电时迁移过程如下图所示。已知该氧化物中为价，为价。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "导电时，和的价态不变"
+   },
+   {
+    "label": "B",
+    "text": "若，与空位的数目相等"
+   },
+   {
+    "label": "C",
+    "text": "与体心最邻近的O原子数为12"
+   },
+   {
+    "label": "D",
+    "text": "导电时、空位移动方向与电流方向相反"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_E8CM5177rvPIqOTbtHxNBg#2024安徽·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_megoAm0yySxlSU1e2.v1Lw",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体熔沸点比较"
+  ],
+  "province": "山东",
+  "year": "2024",
+  "type": "单选",
+  "answer": "B",
+  "stem": "下列物质均为共价晶体且成键结构相似，其中熔点最低的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "金刚石(C)"
+   },
+   {
+    "label": "B",
+    "text": "单晶硅()"
+   },
+   {
+    "label": "C",
+    "text": "金刚砂()"
+   },
+   {
+    "label": "D",
+    "text": "氮化硼(，立方相)"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_megoAm0yySxlSU1e2.v1Lw#2024山东·晶体熔沸点比较]"
+ },
+ {
+  "root_id": "mkjr_2RjqKS_NBe8fGDy.01XF8g",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "辽宁",
+  "year": "2025",
+  "type": "单选",
+  "answer": "B",
+  "stem": "晶体因x变化形成空位而导致颜色各异，当时，其立方晶胞结构如图。设为阿伏加德罗常数值，下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "与W最近且等距的O有6个"
+   },
+   {
+    "label": "B",
+    "text": "x增大时，W的平均价态升高"
+   },
+   {
+    "label": "C",
+    "text": "密度为时，"
+   },
+   {
+    "label": "D",
+    "text": "空位数不同，吸收的可见光波长不同"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_2RjqKS_NBe8fGDy.01XF8g#2025辽宁·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_7oUaOpHn.xwVDwjdbOKUig",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "江西",
+  "year": "2024",
+  "type": "单选",
+  "answer": "D",
+  "stem": "NbO的立方晶胞如图，晶胞参数为anm，P的分数坐标为(0，0，0)，阿伏加德罗常数的值为NA，下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "Nb的配位数是6"
+   },
+   {
+    "label": "B",
+    "text": "Nb和O最短距离为anm"
+   },
+   {
+    "label": "C",
+    "text": "晶体密度"
+   },
+   {
+    "label": "D",
+    "text": "M的分数坐标为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_7oUaOpHn.xwVDwjdbOKUig#2024江西·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_ivmWMjrfEatgbW.YC7OWqA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "四川",
+  "year": "2025",
+  "type": "单选",
+  "answer": "D",
+  "stem": "的四方晶胞(晶胞参数，省略中的氧，只标出)和的立方晶胞如图所示，为阿伏加德罗常数的值。 [图] 下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "晶胞中1位的分数坐标为"
+   },
+   {
+    "label": "B",
+    "text": "晶胞中2位和3位的核间距为"
+   },
+   {
+    "label": "C",
+    "text": "晶胞和晶胞中原子数之比是"
+   },
+   {
+    "label": "D",
+    "text": "晶体密度小于晶体密度"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_ivmWMjrfEatgbW.YC7OWqA#2025四川·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_k6Zt7OVPoxQdUShIUWZ1Sg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "河北",
+  "year": "2024",
+  "type": "单选",
+  "answer": "D",
+  "stem": "金属铋及其化合物广泛应用于电子设备、医药等领域。如图是铋的一种氟化物的立方晶胞及晶胞中MNPQ点的截面图，晶胞的边长为为阿伏加德罗常数的值。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "该铋氟化物的化学式为"
+   },
+   {
+    "label": "B",
+    "text": "粒子S、T之间的距离为"
+   },
+   {
+    "label": "C",
+    "text": "该晶体的密度为"
+   },
+   {
+    "label": "D",
+    "text": "晶体中与铋离子最近且等距的氟离子有6个"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_k6Zt7OVPoxQdUShIUWZ1Sg#2024河北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_lN_l6evTPxRoHwLVtFHVfw",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖北",
+  "year": "2024",
+  "type": "单选",
+  "answer": "C",
+  "stem": "黄金按质量分数分级，纯金为。合金的三种晶胞结构如图，Ⅱ和Ⅲ是立方晶胞。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "I为金"
+   },
+   {
+    "label": "B",
+    "text": "Ⅱ中的配位数是12"
+   },
+   {
+    "label": "C",
+    "text": "Ⅲ中最小核间距"
+   },
+   {
+    "label": "D",
+    "text": "I、Ⅱ、Ⅲ中，与原子个数比依次为、、"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_lN_l6evTPxRoHwLVtFHVfw#2024湖北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_dEyX1El_SUNMQlkUtgtFgg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "广东",
+  "year": "2025",
+  "type": "单选",
+  "answer": "A",
+  "stem": "声波封印，材料是音乐存储技术的基础。下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "制作黑胶唱片使用的聚氯乙烯，其单体是"
+   },
+   {
+    "label": "B",
+    "text": "磁带可由四氧化三铁涂覆在胶带上制成，具有磁性"
+   },
+   {
+    "label": "C",
+    "text": "光碟擦写过程中材料在晶态和非晶态间的可逆转换，涉及物理变化"
+   },
+   {
+    "label": "D",
+    "text": "固态硬盘芯片常使用单晶硅作为基础材料，单晶硅是一种共价晶体"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_dEyX1El_SUNMQlkUtgtFgg#2025广东·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_riMoQ79vNfzc0vo2AQ9BzQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖南",
+  "year": "2024",
+  "type": "单选",
+  "answer": "D",
+  "stem": "是一种高活性人工固氮产物，其合成反应为，晶胞如图所示，下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "合成反应中，还原剂是和C"
+   },
+   {
+    "label": "B",
+    "text": "晶胞中含有的个数为4"
+   },
+   {
+    "label": "C",
+    "text": "每个周围与它最近且距离相等的有8个"
+   },
+   {
+    "label": "D",
+    "text": "为V型结构"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_riMoQ79vNfzc0vo2AQ9BzQ#2024湖南·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_71hlQ0G7p8p3qDuG9U.lVw",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "天津",
+  "year": "2022",
+  "type": "单选",
+  "answer": "D",
+  "stem": "一定条件下，石墨转化为金刚石吸收能量。下列关于石墨和金刚石的说法正确的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "金刚石比石墨稳定"
+   },
+   {
+    "label": "B",
+    "text": "两物质的碳碳键的键角相同"
+   },
+   {
+    "label": "C",
+    "text": "等质量的石墨和金刚石中，碳碳键数目之比为4∶3"
+   },
+   {
+    "label": "D",
+    "text": "可以用X射线衍射仪鉴别金刚石和石墨"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_71hlQ0G7p8p3qDuG9U.lVw#2022天津·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_Q08raNuxL9.C8GCoRk6SEg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "甘肃",
+  "year": "2024",
+  "type": "单选",
+  "answer": "D",
+  "stem": "晶体中，多个晶胞无隙并置而成的结构如图甲所示，其中部分结构显示为图乙，下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "电负性："
+   },
+   {
+    "label": "B",
+    "text": "单质是金属晶体"
+   },
+   {
+    "label": "C",
+    "text": "晶体中存在范德华力"
+   },
+   {
+    "label": "D",
+    "text": "离子的配位数为3"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_Q08raNuxL9.C8GCoRk6SEg#2024甘肃·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_rHMp2UuoHGNeFPoVxLkziQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体熔沸点比较",
+   "晶体的类型与性质"
+  ],
+  "province": "山东",
+  "year": "2022",
+  "type": "单选",
+  "answer": "A",
+  "stem": "、属于第三代半导体材料，二者成键结构与金刚石相似，晶体中只存在键、键。下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "的熔点高于"
+   },
+   {
+    "label": "B",
+    "text": "晶体中所有化学键均为极性键"
+   },
+   {
+    "label": "C",
+    "text": "晶体中所有原子均采取杂化"
+   },
+   {
+    "label": "D",
+    "text": "晶体中所有原子的配位数均相同"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_rHMp2UuoHGNeFPoVxLkziQ#2022山东·晶体熔沸点比较]"
+ },
+ {
+  "root_id": "mkjr_guRTgqZvfoFHHiXbIidA_w",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "福建",
+  "year": "2024",
+  "type": "单选",
+  "answer": "A",
+  "stem": "用探究性质，实验步骤及观察到的现象如下： [图] 该过程中可能涉及的反应有： ① ② ③ ④ 下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "与的配位能力："
+   },
+   {
+    "label": "B",
+    "text": "无色"
+   },
+   {
+    "label": "C",
+    "text": "氧化性："
+   },
+   {
+    "label": "D",
+    "text": "探究过程未发生反应②"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_guRTgqZvfoFHHiXbIidA_w#2024福建·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_FAThmYbA6VUZ16hypgWbOA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "山东",
+  "year": "2022",
+  "type": "多选",
+  "answer": "BD",
+  "stem": "是一种钠离子电池正极材料，充放电过程中正极材料立方晶胞(示意图)的组成变化如图所示，晶胞内未标出因放电产生的0价Cu原子。下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "每个晶胞中个数为x"
+   },
+   {
+    "label": "B",
+    "text": "每个晶胞完全转化为晶胞，转移电子数为8"
+   },
+   {
+    "label": "C",
+    "text": "每个晶胞中0价Cu原子个数为"
+   },
+   {
+    "label": "D",
+    "text": "当转化为时，每转移电子，产生原子"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_FAThmYbA6VUZ16hypgWbOA#2022山东·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr__zj7gEH0CKb.dwpSFRQXSw",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "山东",
+  "year": "2022",
+  "type": "单选",
+  "answer": "D",
+  "stem": "研究笼形包合物结构和性质具有重要意义。化学式为的笼形包合物四方晶胞结构如图所示(H原子未画出)，每个苯环只有一半属于该晶胞。晶胞参数为。回答下列问题： [图] （1）基态原子的价电子排布式为_______，在元素周期表中位置为_______。 （2）晶胞中N原子均参与形成配位键，与的配位数之比为_______；_______；晶胞中有d轨道参与杂化的金属离子是_______。 [图] （3）吡啶()替代苯也可形成类似的笼形包合物。已知吡啶中含有与苯类似的大键、则吡啶中N原子的价层孤电子对占据_______(填标号)。 [图] [图] [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "2s轨道"
+   },
+   {
+    "label": "B",
+    "text": "2p轨道"
+   },
+   {
+    "label": "C",
+    "text": "sp杂化轨道"
+   },
+   {
+    "label": "D",
+    "text": "sp2杂化轨道 （4）在水中的溶解度，吡啶远大于苯，主要原因是①_______，②_______。 （5）、、的碱性随N原子电子云密度的增大而增强，其中碱性最弱的是_______。"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr__zj7gEH0CKb.dwpSFRQXSw#2022山东·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_77bG4NEgFO_HD95X3Mkmrg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "贵州",
+  "year": "2024",
+  "type": "单选",
+  "answer": "C",
+  "stem": "我国科学家首次合成了化合物[K(2，2，2-crypt)][K@Au12Sb20]。其阴离子[K@Au12Sb20]5-为全金属富勒烯(结构如图)，具有与富勒烯C60相似的高对称性。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "富勒烯C60是分子晶体"
+   },
+   {
+    "label": "B",
+    "text": "图示中的K+位于Au形成的二十面体笼内"
+   },
+   {
+    "label": "C",
+    "text": "全金属富勒烯和富勒烯C60互为同素异形体"
+   },
+   {
+    "label": "D",
+    "text": "锑(Sb)位于第五周期第ⅤA族，则其基态原子价层电子排布式是5s25p3"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_77bG4NEgFO_HD95X3Mkmrg#2024贵州·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_gyXhfrOkuM.TmyqEO84ESQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "云南",
+  "year": "2026",
+  "type": "单选",
+  "answer": "C",
+  "stem": "一种新型固态电解质(摩尔质量为)的立方晶胞结构示意图如下。已知：为阿伏加德罗常数的值：以晶胞参数为单位长度建立坐标系可标注晶胞中各原子的位置，称作原子的分数坐标，点原子的分数坐标为。 [图] 下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "点原子的分数坐标为"
+   },
+   {
+    "label": "B",
+    "text": "每个周围与它最近且距离相等的有6个"
+   },
+   {
+    "label": "C",
+    "text": "沿轴方向的投影为第二张图"
+   },
+   {
+    "label": "D",
+    "text": "若晶体密度为，则晶胞参数为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_gyXhfrOkuM.TmyqEO84ESQ#2026云南·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_Z_FrrVmVtRwZlvIIODNrFA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "河北",
+  "year": "2026",
+  "type": "单选",
+  "answer": "A",
+  "stem": "是由我国科学家理论预测并合成的具有高温超导电性的材料，其立方晶胞如图所示，晶胞棱长为。晶体中氢原子与铍原子构成立方体单元()，铍原子位于体心。氢原子Y和Z的分数坐标分别为和。 [图] 下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "La原子周围最紧邻的氢原子有12个"
+   },
+   {
+    "label": "B",
+    "text": "晶胞沿体对角线的投影图为第二张图"
+   },
+   {
+    "label": "C",
+    "text": "X、Y两原子之间的距离为"
+   },
+   {
+    "label": "D",
+    "text": "晶胞中含有4个单元"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_Z_FrrVmVtRwZlvIIODNrFA#2026河北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_FjLw0d8QAPcHzjhJrR0j.Q",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "辽宁",
+  "year": "2024",
+  "type": "单选",
+  "answer": "B",
+  "stem": "环六糊精(D-吡喃葡萄糖缩合物)具有空腔结构，腔内极性较小，腔外极性较大，可包合某些分子形成超分子。图1、图2和图3分别表示环六糊精结构、超分子示意图及相关应用。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "环六糊精属于寡糖"
+   },
+   {
+    "label": "B",
+    "text": "非极性分子均可被环六糊精包合形成超分子"
+   },
+   {
+    "label": "C",
+    "text": "图2中甲氧基对位暴露在反应环境中"
+   },
+   {
+    "label": "D",
+    "text": "可用萃取法分离环六糊精和氯代苯甲醚"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_FjLw0d8QAPcHzjhJrR0j.Q#2024辽宁·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr__Ps4llhBx.mf9KUK_vIWUg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "辽宁",
+  "year": "2024",
+  "type": "单选",
+  "answer": "B",
+  "stem": "某锂离子电池电极材料结构如图。结构1是钴硫化物晶胞的一部分，可代表其组成和结构；晶胞2是充电后的晶胞结构；所有晶胞均为立方晶胞。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "结构1钴硫化物的化学式为"
+   },
+   {
+    "label": "B",
+    "text": "晶胞2中S与S的最短距离为当"
+   },
+   {
+    "label": "C",
+    "text": "晶胞2中距最近的S有4个"
+   },
+   {
+    "label": "D",
+    "text": "晶胞2和晶胞3表示同一晶体"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr__Ps4llhBx.mf9KUK_vIWUg#2024辽宁·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_tX9WqSTh4lGWWenBa5e.JQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "重庆",
+  "year": "2024",
+  "type": "单选",
+  "answer": "B",
+  "stem": "储氢材料的晶胞结构如图所示，的摩尔质量为，阿伏加德罗常数的值为。下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "的配位数为2"
+   },
+   {
+    "label": "B",
+    "text": "晶胞中含有2个"
+   },
+   {
+    "label": "C",
+    "text": "晶体密度的计算式为"
+   },
+   {
+    "label": "D",
+    "text": "(i)和(ii)之间的距离为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_tX9WqSTh4lGWWenBa5e.JQ#2024重庆·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_pGOLWhrW1LaBCo5yLY4Vcg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "河北",
+  "year": "2025",
+  "type": "单选",
+  "answer": "D",
+  "stem": "是一种具有优异磁性能的稀土永磁材料，在航空航天等领域中获得重要应用。的六方晶胞示意图如下，晶胞参数、，M、N原子的分数坐标分别为、。设是阿伏加德罗常数的值。 [图] 下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "该物质的化学式为"
+   },
+   {
+    "label": "B",
+    "text": "体心原子的分数坐标为"
+   },
+   {
+    "label": "C",
+    "text": "晶体的密度为"
+   },
+   {
+    "label": "D",
+    "text": "原子Q到体心的距离为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_pGOLWhrW1LaBCo5yLY4Vcg#2025河北·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_DQtTnGh9bb5AcUvTyJqG.A",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "河南",
+  "year": "2025",
+  "type": "单选",
+  "answer": "D",
+  "stem": "我国科研人员合成了一种深紫外双折射晶体材料，其由原子序数依次增大五种短周期元素和Z组成。基态X原子的s轨道中电子总数比p轨道中电子数多所在族的族序数等于Q的质子数，基态Y和Z原子的原子核外均只有1个未成对电子，且二者核电荷数之和为Q的4倍。下列说法正确的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "为极性分子"
+   },
+   {
+    "label": "B",
+    "text": "为共价晶体"
+   },
+   {
+    "label": "C",
+    "text": "原子半径："
+   },
+   {
+    "label": "D",
+    "text": "1个分子中有2个键"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_DQtTnGh9bb5AcUvTyJqG.A#2025河南·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_OmKC9llhVXQK6xXz5hbDYg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "浙江",
+  "year": "2025",
+  "type": "单选",
+  "answer": "C",
+  "stem": "配合物二草酸合铜酸钾，是制备金属有机框架材料的一种前驱体。某研究小组开展探究实验，步骤如下： 步骤I：下，水中依次加入充分反应后，得到混合溶液M； 步骤Ⅱ：混合溶液M中加入充分反应，趁热过滤得滤液N； [图] 步骤Ⅲ： 步骤Ⅳ：加热脱水，化合物P、化合物Q均转化为。 已知： i．时，的的。 ⅱ．微溶于冷水、易溶于热水，在约时分解。 请回答： （1）中，与形成配位键的配位原子是_______(填元素符号)。 （2）步骤I所得的混合溶液M，在时其最接近于_______。",
+  "options": [
+   {
+    "label": "A",
+    "text": "样品质量、钾的物质的量"
+   },
+   {
+    "label": "B",
+    "text": "钾的物质的量、铜的物质的量"
+   },
+   {
+    "label": "C",
+    "text": "铜的物质的量、草酸根的物质的量"
+   },
+   {
+    "label": "D",
+    "text": "草酸根的物质的量、水的物质的量 （6）有同学认为：根据现有探究实验结果可知，化合物P、化合物Q结晶形状不同是由降温速率不同引起的。请判断该同学观点正误，并说明理由_______。"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_OmKC9llhVXQK6xXz5hbDYg#2025浙江·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_sH9htzT4qTv.BUWhyX4jvg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "贵州",
+  "year": "2026",
+  "type": "单选",
+  "answer": "C",
+  "stem": "中俄科学家合成的世界上首个氦钠电子化合物，由、He原子和电子对()组成，化学式为，也可以表示为，其晶体结构(局部，电子对占位未表示)如图1，晶体结构在、、平面的投影(局部)均如图2. [图] 设为阿伏加德罗常数的值。下列说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "该化合物的化学式为"
+   },
+   {
+    "label": "B",
+    "text": "He的配位数为8"
+   },
+   {
+    "label": "C",
+    "text": "该晶体的密度为"
+   },
+   {
+    "label": "D",
+    "text": "两个的最近核间距为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_sH9htzT4qTv.BUWhyX4jvg#2026贵州·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_EgvR7QojrDdREMunq2JYsg",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "重庆",
+  "year": "2026",
+  "type": "单选",
+  "answer": "D",
+  "stem": "某化合物在一定温度下电导率发生突跃，可作为快离子导体材料，其晶胞结构如图所示。下列相关叙述 错误的是 第 6页/共 21页",
+  "options": [
+   {
+    "label": "A",
+    "text": "该化合物的化学式为"
+   },
+   {
+    "label": "B",
+    "text": "相邻 核间距都相等"
+   },
+   {
+    "label": "C",
+    "text": "与 配位的 个数为 4"
+   },
+   {
+    "label": "D",
+    "text": "和空位的数目比为 1∶3"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_EgvR7QojrDdREMunq2JYsg#2026重庆·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_EOhOW4IJwqYBHNCen123RQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "陕晋青宁",
+  "year": "2026",
+  "type": "单选",
+  "answer": "B",
+  "stem": "我国科研人员利用钨的氧化物开发了新型催化剂。该氧化物的六方晶胞结构如图，2号O的分数坐标为 。为阿伏加德罗常数的值。下列说法正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "该氧化物的化学式为WO2"
+   },
+   {
+    "label": "B",
+    "text": "晶体密度为"
+   },
+   {
+    "label": "C",
+    "text": "3号W的分数坐标为"
+   },
+   {
+    "label": "D",
+    "text": "1号O和3号W的核间距为"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_EOhOW4IJwqYBHNCen123RQ#2026陕晋青宁·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_aGQOF_lmlND0aYv3z41_vw",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "贵州",
+  "year": "2025",
+  "type": "单选",
+  "answer": "B",
+  "stem": "常温常压下，Li和反应生成红棕色、具有高度离子导电性的。由a、b两层构成，其a、b层及晶体结构如图。 [图] 下列说法正确的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "每生成1 mol ，转移1 mol电子"
+   },
+   {
+    "label": "B",
+    "text": "相邻Li与N间的作用力：层间>层内"
+   },
+   {
+    "label": "C",
+    "text": "N周围最近且等核间距的Li数目为6"
+   },
+   {
+    "label": "D",
+    "text": "的晶体类型为共价晶体"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_aGQOF_lmlND0aYv3z41_vw#2025贵州·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_G.JmJvc4WINNWBJWdIUC1g",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算",
+   "晶体的类型与性质"
+  ],
+  "province": "重庆",
+  "year": "2025",
+  "type": "单选",
+  "answer": "C",
+  "stem": "化合物X的晶胞如图所示，下列叙述正确的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "X中存在键"
+   },
+   {
+    "label": "B",
+    "text": "X属于混合型晶体"
+   },
+   {
+    "label": "C",
+    "text": "X的化学式可表示为"
+   },
+   {
+    "label": "D",
+    "text": "X中C原子上有1对孤电子对"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_G.JmJvc4WINNWBJWdIUC1g#2025重庆·晶胞计算]"
+ },
+ {
+  "root_id": "mkjr_kI7db.EvWAAIt3TebWwgcA",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "黑吉辽蒙",
+  "year": "2026",
+  "type": "单选",
+  "answer": "A",
+  "stem": "大面积单原子层二维金属制备过程示意图如下。下列说法错误的是 [图] [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "位于周期表第四周期第ⅢA族，其简化电子排布式为"
+   },
+   {
+    "label": "B",
+    "text": "蓝宝石砧座的硬度高，其主要成分可当作共价晶体"
+   },
+   {
+    "label": "C",
+    "text": "常温常压下，等物质的量的能量高于晶体"
+   },
+   {
+    "label": "D",
+    "text": "的一个基本结构单元为第二张图"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_kI7db.EvWAAIt3TebWwgcA#2026黑吉辽蒙·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_5eHLgqN5QaLJyYjAoQaO7g",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶体的类型与性质"
+  ],
+  "province": "湖北",
+  "year": "2022",
+  "type": "单选",
+  "answer": "A",
+  "stem": "在高温高压下可转变为具有一定导电性、高硬度的非晶态碳玻璃。下列关于该碳玻璃的说法错误的是",
+  "options": [
+   {
+    "label": "A",
+    "text": "具有自范性"
+   },
+   {
+    "label": "B",
+    "text": "与互为同素异形体"
+   },
+   {
+    "label": "C",
+    "text": "含有杂化的碳原子"
+   },
+   {
+    "label": "D",
+    "text": "化学性质与金刚石有差异"
+   }
+  ],
+  "has_media": false,
+  "ref": "[Card#ID/mkjr_5eHLgqN5QaLJyYjAoQaO7g#2022湖北·晶体的类型与性质]"
+ },
+ {
+  "root_id": "mkjr_IVQqc0SGwz2Geb7wowrmLQ",
+  "chapter": "选必二 第3章 晶体结构与性质",
+  "points": [
+   "晶胞计算"
+  ],
+  "province": "湖北",
+  "year": "2022",
+  "type": "单选",
+  "answer": "B",
+  "stem": "某立方卤化物可用于制作光电材料，其晶胞结构如图所示。下列说法错误的是 [图]",
+  "options": [
+   {
+    "label": "A",
+    "text": "的配位数为6"
+   },
+   {
+    "label": "B",
+    "text": "与距离最近的是"
+   },
+   {
+    "label": "C",
+    "text": "该物质的化学式为"
+   },
+   {
+    "label": "D",
+    "text": "若换为，则晶胞棱长将改变"
+   }
+  ],
+  "has_media": true,
+  "ref": "[Card#ID/mkjr_IVQqc0SGwz2Geb7wowrmLQ#2022湖北·晶胞计算]"
+ }
+]
